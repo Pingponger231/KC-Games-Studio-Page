@@ -1,0 +1,60 @@
+body
+{
+	background-color: rgba(75,90,110, 0.3);
+	color: rgb(15, 25, 150);
+}
+header
+{
+	color: rgb(150, 25, 15); 
+	font-size: 28px;   
+	text-align: center;
+}
+h2
+{
+	color: rgb(100, 150, 0);
+}
+button
+{
+	width: 160px;   
+    height: 40px;
+	margin-left: 2%; 
+	color: rgb(150, 25, 15);
+	cursor: pointer;
+}
+.description 
+{
+    margin: 20px;
+    padding: 2px;
+}
+.key_features
+{
+	margin: 20px;
+    padding: 2px;
+}
+.development
+{
+	margin: 20px;
+    padding: 2px;
+}
+.screenshots_text
+{
+	margin: 20px;
+    padding: 2px;
+}
+.play-link
+{
+	margin: 20px;
+    padding: 2px;
+}
+.screenshots
+{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 10px;
+	flex-wrap: wrap;
+}
+.screenshots img
+{
+	width: 90%;
+}

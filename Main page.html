@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KC Games Studio</title>
+	<link rel="stylesheet" href="style_main_page.css">
+</head>
+<body>
+	<header>
+		<h1> KC Games Studio </h1>
+	</header>
+	<main>
+		<section class = "About_us">
+			<h2>About Us </h2>
+			
+			 <p>KC Games Studio is an independent game development studio founded by a young developer from Poland. The studio focuses on creating original games, experimenting with new ideas, and continuously improving its projects. </p>
+			
+			 <p>What started as a personal passion for programming and game development has grown into an independent development project. Our goal is to create enjoyable gaming experiences while developing our technical skills and exploring new possibilities in game design. </p>
+		</section>
+		<section class = "Technology_we_use">
+			<h2>Technologies We Use</h2>
+
+			<p>We use a variety of technologies and tools to develop our projects:</p>
+			
+			<ul>
+			<li><strong> C++ </strong> – Our primary programming language, used for game development.</li>
+			<li><strong> raylib </strong> – A lightweight library used to create 2D games and handle graphics, input, and audio.</li>
+			<li><strong> HTML </strong> – Used to build websites and present our projects.</li>
+			<li><strong> CSS </strong> – Used to design and style our websites.</li>
+			<li><strong> JavaScript </strong> – Used to add interactivity and dynamic functionality to web projects.</li>
+			<li><strong> Git </strong> – Used for version control and managing development.</li>
+			</ul>
+		</section>
+		<section class = "Our_games">
+			<h2>Our Games</h2>
+
+			<p>We develop independent games focused on gameplay, creativity, and continuous improvement. </p>
+
+			 <strong> Avoid Bubbles </strong> – A 2D arcade survival game where players face increasingly difficult challenges, enemies, and boss battles.
+			 <br> <br>
+			 <div class = "Avoid-Bubbles">
+				 <img src = "images/Avoid-Bubbles-icon.png" alt="Avoid Bubbles Icon">
+				 <button onclick="goToGames()">Check this game</button>
+			 </div>
+			<p> More projects are planned for the future. </p>
+		</section>
+		<section class = "Contact">
+			<h2>Contact</h2>
+
+			<p>Have a question, suggestion, or collaboration idea? Feel free to get in touch with us. </p>
+			<form id = "email_form">
+				<label for="email">Your email:</label>
+				<input type = "email" id ="email" required>
+				<button type="submit" id="send_button">Enter</button>
+				<br>
+				<p id="comunicate"></p>
+			</form>	
+		</section>
+	</main>
+	<script src = "script.js"></script>
+</body>
+</html>
+		

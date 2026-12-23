@@ -1,0 +1,67 @@
+body {
+    background-color: #16213e; /* Głęboki granat */
+    color: #a8dadc;            /* Jasny, pastelowy błękit */
+	font-family: Inter;
+	font-family: Arial, sans-serif;
+    margin: 0;
+}
+header
+{
+	color: #facc15; 
+	font-size: 34px;   
+	text-align: center;
+}
+h2
+{
+	color: rgb(100, 150, 0);
+	font-size: 25px;
+}
+.About_us
+{
+	margin: 20px;
+	padding: 2px;
+}
+.Technology_we_use
+{
+	margin: 20px;
+	padding: 2px;
+}
+.Our_games
+{
+	margin: 20px;
+	padding: 2px;
+}
+.Contact
+{
+	background-color: #23335d; 
+	color: #e0f2fe;            
+    padding: 25px;             
+    border-radius: 12px;       
+    margin-top: 30px;          
+}
+.Contact h2 {
+    color: #e11d48;            
+    margin-top: 0;             
+}
+.Avoid-Bubbles img
+{
+	width: 120px;
+    height: 120px;
+    object-fit: contain;
+}
+.Avoid-Bubbles
+{
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	flex-wrap: wrap;
+}
+.Avoid-Bubbles button {
+    width: 180px;   
+    height: 45px;  
+    font-size: 16px;
+    cursor: pointer;
+	color: rgb(150, 25, 15);
+}
+
+
